@@ -1,0 +1,5 @@
+tweepy==4.14.0
+requests==2.32.3
+python-dotenv==1.0.1
+APScheduler==3.10.4
+standard-imghdr==3.13.0
